@@ -1,0 +1,5 @@
+.build/
+exports/
+exports-4bit/
+*.aimodel
+.DS_Store

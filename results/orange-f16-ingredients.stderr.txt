@@ -1,0 +1,22 @@
+2026-12-22 18:28:18.781 coreai-vlm-recipe[96332:2009488] Warning: no minimum deployment target from CoreAI's target spec; defaulting to the current device's platform and version (27.4.0).
+2026-12-22 18:28:36.798 coreai-vlm-recipe[96332:2009952] Warning: no minimum deployment target from CoreAI's target spec; defaulting to the current device's platform and version (27.4.0).
+2026-12-22 18:28:39.382 coreai-vlm-recipe[96332:2009978] Warning: no minimum deployment target from CoreAI's target spec; defaulting to the current device's platform and version (27.4.0).
+{"load_seconds":103.85711193084717,"mode":"raw","response_seconds":219.45955896377563}
+      324.67 real        10.43 user        62.96 sys
+          2328494080  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              544835  page reclaims
+             3513388  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               74701  voluntary context switches
+             2111272  involuntary context switches
+        310787351714  instructions retired
+        205937787302  cycles elapsed
+           829987200  peak memory footprint
