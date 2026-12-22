@@ -70,10 +70,10 @@ or document that `@Generable` is unsupported on VLM models. Supporting it would
 make an image → typed JSON flow possible through the same `LanguageModelSession`
 API already used for the custom text models in the WWDC26 demo.
 
-**Reproducer:** https://github.com/[user]/coreai-vlm-recipe-demo (link after
-publication). Raw trace:
-`results/orange-4bit-generable-error.stderr.txt` and
-`results/orange-4bit-fake-capability-error.stderr.txt`.
+**Reproducer:** https://github.com/platonic-solid/coreai-vlm-recipe-demo
+(filed as [apple/coreai-models#690](https://github.com/apple/coreai-models/issues/690)).
+Raw trace: [results/orange-4bit-generable-error.stderr.txt](https://github.com/platonic-solid/coreai-vlm-recipe-demo/blob/main/results/orange-4bit-generable-error.stderr.txt)
+and [results/orange-4bit-fake-capability-error.stderr.txt](https://github.com/platonic-solid/coreai-vlm-recipe-demo/blob/main/results/orange-4bit-fake-capability-error.stderr.txt).
 
 ## Note for existing issue #683
 

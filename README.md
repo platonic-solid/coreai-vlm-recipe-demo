@@ -126,10 +126,12 @@ useful mobile/on-device recipe path right now.
 3. **Raise the effective image resolution for OCR.** 448×448 (196 tokens) is
    far below what the existing MLX-VLM route uses; f16 was mostly right on this
    card but repeated some lines, and smaller handwriting will be worse.
-4. Existing upstream issue:
-   [apple/coreai-models#683](https://github.com/apple/coreai-models/issues/683)
-   covers the 4-bit `inputs_embeds` export failure. I have not opened a
-   separate issue for guided VLM output yet.
+4. Upstream issues:
+   - [apple/coreai-models#690](https://github.com/apple/coreai-models/issues/690)
+     covers the missing guided generation (`.vision`-only capability and no
+     schema-aware decoding) in `CoreAIVisionLanguageModel`.
+   - [apple/coreai-models#683](https://github.com/apple/coreai-models/issues/683)
+     covers the 4-bit `inputs_embeds` export failure.
 
 ## Practical conclusion
 
